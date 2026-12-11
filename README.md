@@ -27,19 +27,3 @@ sysctl -w net.ipv6.conf.all.disable_ipv6=1 && sysctl -w net.ipv6.conf.default.di
   ```html
 AMOKHAN
  ```
-
-♦️ REVIEW AUTOSCRIPT COMBINE PICTURE BELOW <br>
-
-<b>
-<br>
-</b>
-<p align="center">
-  <img src="enter your repo" width="400" title="1"><br>
-<br>
- <img src="enter your repo" width="400" title="2"><br>
-<br>
- <img src="enter your repo" width="400" title="3"><br>
-<br>
-<img src="enter your repo" width="400" title="4"><br>
-<br>                                                                                                                                       
-</p>
