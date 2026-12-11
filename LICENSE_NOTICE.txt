@@ -1,0 +1,31 @@
+Original work: Simple-Dimple
+Copyright (c) 2023 SakuraV3 & V3SAKURAAIRIV3
+Distributed under the SakuraV3 Permissive Software License (2023); see "SakuraV3 Software License (2023).pdf".
+
+Per Section 2 of that license, the original repository URL must be replaced
+with your own repository before redistribution. Your repository is now enter your repo
+and the Telegram contact is https://t.me/freetric8.
+
+Modified and rebranded as Amokhani X7:
+- Scripts recovered from shc-packed binaries into readable shell source.
+- License key changed to: ELITE
+- Branding changed to: Amokhani X7
+- Stray 'fi' removed from tools.sh.
+
+Ubuntu 24 changes:
+- setup.sh installs python3 (not the removed 'python' package) and net-tools (netstat).
+- Removed the remote PAM password download from ssh/ssh-vpn.sh.
+- Remaining Indonesian UI text and comments translated to English.
+- Not tested on a live Ubuntu 24 server; test on a staging VPS first.
+- Python 2 websocket proxies (sshws/ws-stunnel, openssh-socket.py, dropbear-ws.py)
+  ported to Python 3 (print(), except-as, queue import, mixed tab/space indent fixed,
+  e.strerror replaced by str(e)). They take the port as a positional argument.
+
+Install fixes (v2):
+- setup.sh and sub-scripts copy files from the extracted package (/root/amokhani)
+  instead of downloading them from raw.githubusercontent.com. Menu commands
+  (menu, menu-ssh, ...) are now installed into /usr/bin from the local files.
+- Fixed branding that broke shell syntax: "Amokhani X7" used as a variable name
+  in backup/set-br.sh; unquoted values with spaces in ssh/ssh-vpn.sh; a URL with
+  spaces in slowdns.sh.
+- up.sh is not in the package; that step is now skipped with a warning.
